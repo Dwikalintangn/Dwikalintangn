@@ -1,67 +1,67 @@
+<!-- TOP CYBERPUNK / HUD BANNER -->
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=230&section=header&text=Hi%20there,%20I'm%20Dwika%20Lintang%20👋&fontSize=55&fontColor=ffffff&fontAlign=50&fontAlignY=38&desc=Full%20Stack%20Web%20Developer%20%7C%20Digital%20Transformation%20%26%20UI%2FUX%20Enthusiast&descSize=18&descAlign=50&descAlignY=60&animation=fadeIn" width="100%"/>
+  <img src="https://capsule-render.vercel.app/api?type=shark&color=0:0d1117,50:1f2937,100:0ea5e9&height=200&section=header&text=DWIKA_LINTANG.DEV&fontSize=44&fontColor=38bdf8&fontAlign=50&fontAlignY=38&desc=%5B%20FULL%20STACK%20ARCHITECT%20%7C%20DIGITAL%20TRANSFORMATION%20%7C%20UI%2FUX%20CRAFTER%20%5D&descSize=14&descColor=e2e8f0&descAlign=50&descAlignY=62&animation=twinkling" width="100%"/>
 </div>
 
+<!-- TERMINAL TYPING EFFECT -->
 <div align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&lines=Building+Interactive+%26+Scalable+Web+Applications;Digital+Transformation+%26+Workflow+Automation;Crafting+Clean+Code%2C+Modern+UI%2C+and+Smart+Systems" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=15&duration=2500&pause=800&color=22D3EE&background=0D111700&center=true&vCenter=true&width=720&lines=%24+whoami+%E2%86%92+Dwika+Lintang+Nugraha+(B.Eng.+Informatics%2C+Cum+Laude);%24+cat+mission.txt+%E2%86%92+Turning+complex+workflows+into+sleek+web+apps;%24+status+--current+%E2%86%92+Shipping+Next.js%2C+Laravel+%26+Automated+Systems" alt="Typing SVG" />
   </a>
 </div>
 
 <br/>
 
+<!-- SOCIAL & TELEMETRY PILLS -->
 <div align="center">
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Dwika_Lintang_Nugraha-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/dwika-lintang-nugraha/)
-[![Gmail](https://img.shields.io/badge/Gmail-dwikalintangn%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:dwikalintangn@gmail.com)
-[![Instagram](https://img.shields.io/badge/Instagram-Connect-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/USERNAME_KAMU)
-
+  <a href="https://www.linkedin.com/in/dwika-lintang-nugraha/"><img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
+  <a href="mailto:dwikalintangn@gmail.com"><img src="https://img.shields.io/badge/GMAIL-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/></a>
+  <a href="https://instagram.com/USERNAME_KAMU"><img src="https://img.shields.io/badge/INSTAGRAM-E4405F?style=for-the-badge&logo=instagram&logoColor=white"/></a>
+  <img src="https://komarev.com/ghpvc/?username=Dwikalintangn&label=VIEWS&color=0284c7&style=for-the-badge" alt="Views" />
 </div>
 
 ---
 
-### 💻 About Me & Tech Stack
+### 🖥️ System Console & Developer Stats
 
 <table>
   <tr>
-    <td valign="top" width="50%">
-      <h3>👨‍💻 About Me</h3>
-      <p>
-        I'm a <b>Full Stack Web Developer</b> passionate about building interactive, visual-first web applications, enterprise internal systems, and automated digital workflows.
+    <td width="52%" valign="top">
+
+```bash
+dwika@dev-station:~$ neofetch --profile
+
+  ██████╗ ██╗    ██╗██╗██╗  ██╗ █████╗ 
+  ██╔══██╗██║    ██║██║██║ ██╔╝██╔══██╗
+  ██║  ██║██║ █╗ ██║██║█████╔╝ ███████║
+  ██║  ██║██║███╗██║██║██╔═██╗ ██╔══██║
+  ██████╔╝╚███╔███╔╝██║██║  ██╗██║  ██║
+  ╚═════╝  ╚══╝╚══╝ ╚═╝╚═╝  ╚═╝╚═╝  ╚═╝
+-----------------------------------------
+OS      : Full Stack Web Environment
+Host    : Institut Teknologi PLN (Cum Laude)
+Role    : Full Stack Dev & DX Specialist
+Focus   : Interactive UI, Web Portals & QA
+Stack   : Next.js • TypeScript • Laravel • SQL
+Tools   : n8n • Cypress • SonarQube • Figma
+Fuel    : Iced Americano [██████████] 100%
+```
+
+</td>
+    <td width="48%" valign="top">
+      <h4>🛠️ Tech Stack</h4>
+      <p><b>Frontend:</b><br/>
+        <img src="https://skillicons.dev/icons?i=nextjs,react,ts,js,tailwind,bootstrap,figma&theme=dark" />
       </p>
-      <ul>
-        <li>🎓 <b>Education:</b> B.Eng. in Informatics Engineering — Institut Teknologi PLN (Cum Laude)</li>
-        <li>🏢 <b>Current Focus:</b> Digital Transformation (DX) & Full Stack Web Systems</li>
-        <li>🛠️ <b>Interests:</b> Modern UI/UX, Interactive Web Animations, System Architecture & QA</li>
-        <li>☕ <b>Fun Fact:</b> Powered by Americano & clean commits!</li>
-      </ul>
-    </td>
-    <td valign="top" width="50%">
-      <h3>🛠️ Tech Stack & Tools</h3>
-      <p><b>Frontend & UI:</b></p>
-      <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" />
-      <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" />
-      <img src="https://img.shields.io/badge/TypeScript-007ACC?style=flat-square&logo=typescript&logoColor=white" />
-      <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" />
-      <img src="https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=flat-square&logo=tailwind-css&logoColor=white" />
-      <img src="https://img.shields.io/badge/Bootstrap-563D7C?style=flat-square&logo=bootstrap&logoColor=white" />
-      <br/><br/>
-      <p><b>Backend & Databases:</b></p>
-      <img src="https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white" />
-      <img src="https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white" />
-      <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" />
-      <img src="https://img.shields.io/badge/Express.js-404D59?style=flat-square&logo=express&logoColor=white" />
-      <img src="https://img.shields.io/badge/Prisma-2D3748?style=flat-square&logo=prisma&logoColor=white" />
-      <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" />
-      <img src="https://img.shields.io/badge/SQL_Server-CC2927?style=flat-square&logo=microsoftsqlserver&logoColor=white" />
-      <br/><br/>
-      <p><b>DevOps, Automation & Design:</b></p>
-      <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" />
-      <img src="https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white" />
-      <img src="https://img.shields.io/badge/Cypress-17202C?style=flat-square&logo=cypress&logoColor=white" />
-      <img src="https://img.shields.io/badge/SonarQube-4E9BCD?style=flat-square&logo=sonarqube&logoColor=white" />
-      <img src="https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white" />
-      <img src="https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white" />
+      <p><b>Backend & Database:</b><br/>
+        <img src="https://skillicons.dev/icons?i=laravel,php,nodejs,express,prisma,python,mysql&theme=dark" />
+        <img src="https://img.shields.io/badge/SQL_Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white" height="48" />
+      </p>
+      <p><b>QA & Automation:</b><br/>
+        <img src="https://skillicons.dev/icons?i=git,github,postman,cypress&theme=dark" />
+        <img src="https://img.shields.io/badge/SonarQube-4E9BCD?style=for-the-badge&logo=sonarqube&logoColor=white" height="48" />
+        <img src="https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white" height="48" />
+      </p>
     </td>
   </tr>
 </table>
