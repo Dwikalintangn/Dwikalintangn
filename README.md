@@ -57,11 +57,11 @@ Fuel    : Iced Americano [██████████] 100%
         <img src="https://skillicons.dev/icons?i=laravel,php,nodejs,express,prisma,python,mysql&theme=dark" />
         <img src="https://img.shields.io/badge/SQL_Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white" height="48" />
       </p>
-      <p><b>QA & Automation:</b><br/>
-        <img src="https://skillicons.dev/icons?i=git,github,postman,cypress&theme=dark" />
-        <img src="https://img.shields.io/badge/SonarQube-4E9BCD?style=for-the-badge&logo=sonarqube&logoColor=white" height="48" />
-        <img src="https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white" height="48" />
-      </p>
+     <p><b>QA & Automation:</b><br/>
+  <img src="https://skillicons.dev/icons?i=git,github,postman,cypress&theme=dark" />
+  <img src="https://img.shields.io/badge/SonarQube-4E9BCD?style=for-the-badge&logo=sonarqube&logoColor=white" height="48" />
+  <img src="https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white" height="48" />
+<img src="https://img.shields.io/npm/v/supertest?style=for-the-badge&logo=npm&logoColor=white&label=supertest&color=CB3837" height="48" alt="supertest" /></p>
     </td>
   </tr>
 </table>
